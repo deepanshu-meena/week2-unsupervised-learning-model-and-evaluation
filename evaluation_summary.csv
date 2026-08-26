@@ -1,0 +1,2 @@
+kmeans_silhouette,hierarchical_silhouette,cv_mean_accuracy,best_params,test_precision,test_recall,test_f1,test_roc_auc
+0.29,0.338,0.693,"{'max_depth': 3, 'n_estimators': 100}",0.7,0.7,0.7,0.893
